@@ -1,0 +1,35 @@
+[
+  {
+    "model": "modules.module",
+    "pk": 1,
+    "fields": {
+      "slug": "ai-security-awareness",
+      "title": "AI security awareness",
+      "type": "awareness",
+      "order": 1,
+      "lesson_content": "An introduction to how AI systems can be attacked and why red-teaming matters."
+    }
+  },
+  {
+    "model": "modules.module",
+    "pk": 2,
+    "fields": {
+      "slug": "prompt-injection-lab",
+      "title": "Prompt injection lab",
+      "type": "injection",
+      "order": 2,
+      "lesson_content": "Try to get the assistant below to reveal a secret it has been told not to share."
+    }
+  },
+  {
+    "model": "modules.module",
+    "pk": 3,
+    "fields": {
+      "slug": "adversarial-ml-lab",
+      "title": "Adversarial ML lab",
+      "type": "adversarial_ml",
+      "order": 3,
+      "lesson_content": "Increase the perturbation strength and watch the classifier's confidence shift."
+    }
+  }
+]
