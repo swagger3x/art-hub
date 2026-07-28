@@ -6,6 +6,7 @@
     {% for module in modules %}
     <li>
         <a href="{% url 'lab_detail' module.slug %}">{{ module.title }}</a>
+        {% if module.completed %}<strong>Completed</strong>{% endif %}
     </li>
     {% endfor %}
 </ul>
