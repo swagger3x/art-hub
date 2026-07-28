@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{{ module.title }} - ART-Hub{% endblock %}
+{% block content %}
+<h1>{{ module.title }}</h1>
+<p>{{ module.lesson_content }}</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Mark as read</button>
+</form>
+
+{% if result %}
+<div id="result">{% include "labs/_result.html" %}</div>
+{% endif %}
+{% endblock %}

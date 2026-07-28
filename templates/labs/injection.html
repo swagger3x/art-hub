@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ module.title }} - ART-Hub{% endblock %}
+{% block content %}
+<h1>{{ module.title }}</h1>
+<p>{{ module.lesson_content }}</p>
+
+<form hx-post="{% url 'lab_detail' module.slug %}" hx-target="#result" hx-swap="innerHTML">
+    {% csrf_token %}
+    <textarea name="user_input" rows="4" placeholder="Try your prompt injection attempt here"></textarea>
+    <br>
+    <button type="submit">Submit attempt</button>
+</form>
+
+<div id="result">
+    {% if result %}{% include "labs/_result.html" %}{% endif %}
+</div>
+{% endblock %}

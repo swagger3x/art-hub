@@ -14,6 +14,7 @@ nav {
     border-bottom: 1px solid #ddd;
 }
 nav a { text-decoration: none; color: #185fa5; }
+textarea, input[type="range"] { width: 100%; margin: 0.5rem 0; }
 button {
     background: #185fa5;
     color: #fff;
@@ -21,4 +22,10 @@ button {
     padding: 0.5rem 1rem;
     border-radius: 4px;
     cursor: pointer;
+}
+#result {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #f4f4f4;
+    border-radius: 4px;
 }
